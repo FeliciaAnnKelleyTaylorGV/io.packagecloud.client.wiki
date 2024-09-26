@@ -1,0 +1,1 @@
+io.packagecloud.client.UnauthorizedException
